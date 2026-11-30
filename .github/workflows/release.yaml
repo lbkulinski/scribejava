@@ -42,7 +42,7 @@ jobs:
         id: ver
         run: |
           set -Eeuo pipefail
-          VERSION="$(./mvnw -q -N -DforceStdout help:evaluate -Dexpression=project.version)"
+          VERSION="$(./mvnw -q -DforceStdout help:evaluate -Dexpression=project.version)"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Check the version

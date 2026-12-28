@@ -247,7 +247,7 @@
 
     <properties>
         <java.release>11</java.release>
-        <pmdVersion>6.51.0</pmdVersion>
+        <pmdVersion>7.22.0</pmdVersion>
         <netty.version>4.2.21.Final</netty.version>
         <netty.tcnative.version>2.0.86.Final</netty.tcnative.version>
         <commons-codec.version>1.23.0</commons-codec.version>

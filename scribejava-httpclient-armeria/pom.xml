@@ -22,13 +22,13 @@
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
-            <version>2.0.3</version>
+            <version>2.0.20</version>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>com.linecorp.armeria</groupId>
             <artifactId>armeria</artifactId>
-            <version>1.43.1</version>
+            <version>1.44.0</version>
         </dependency>
         <!-- Netty is declared directly so that consumers resolve a patched version instead of the older one that Armeria declares. Keep in sync with netty.version in the root pom. -->
         <dependency>

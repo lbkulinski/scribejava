@@ -50,10 +50,7 @@ public class OpenIdOAuth2AccessToken extends OAuth2AccessToken {
         if (getClass() != obj.getClass()) {
             return false;
         }
-        if (!super.equals(obj)) {
-            return false;
-        }
-
-        return Objects.equals(openIdToken, ((OpenIdOAuth2AccessToken) obj).getOpenIdToken());
+        return super.equals(obj)
+                && Objects.equals(openIdToken, ((OpenIdOAuth2AccessToken) obj).getOpenIdToken());
     }
 }

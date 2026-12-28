@@ -41,10 +41,7 @@ public class VKOAuth2AccessToken extends OAuth2AccessToken {
         if (getClass() != obj.getClass()) {
             return false;
         }
-        if (!super.equals(obj)) {
-            return false;
-        }
-
-        return Objects.equals(email, ((VKOAuth2AccessToken) obj).getEmail());
+        return super.equals(obj)
+                && Objects.equals(email, ((VKOAuth2AccessToken) obj).getEmail());
     }
 }

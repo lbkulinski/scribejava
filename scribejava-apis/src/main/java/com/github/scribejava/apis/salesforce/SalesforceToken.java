@@ -46,9 +46,7 @@ public class SalesforceToken extends OAuth2AccessToken {
         if (getClass() != obj.getClass()) {
             return false;
         }
-        if (!super.equals(obj)) {
-            return false;
-        }
-        return Objects.equals(instanceUrl, ((SalesforceToken) obj).getInstanceUrl());
+        return super.equals(obj)
+                && Objects.equals(instanceUrl, ((SalesforceToken) obj).getInstanceUrl());
     }
 }

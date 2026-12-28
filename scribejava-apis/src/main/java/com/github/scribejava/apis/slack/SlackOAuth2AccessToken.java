@@ -38,10 +38,7 @@ public class SlackOAuth2AccessToken extends OAuth2AccessToken {
         if (getClass() != obj.getClass()) {
             return false;
         }
-        if (!super.equals(obj)) {
-            return false;
-        }
-
-        return Objects.equals(userAccessToken, ((SlackOAuth2AccessToken) obj).getUserAccessToken());
+        return super.equals(obj)
+                && Objects.equals(userAccessToken, ((SlackOAuth2AccessToken) obj).getUserAccessToken());
     }
 }

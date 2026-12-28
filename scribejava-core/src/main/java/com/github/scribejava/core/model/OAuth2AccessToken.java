@@ -124,9 +124,7 @@ public class OAuth2AccessToken extends Token {
         if (!Objects.equals(refreshToken, other.getRefreshToken())) {
             return false;
         }
-        if (!Objects.equals(scope, other.getScope())) {
-            return false;
-        }
-        return Objects.equals(expiresIn, other.getExpiresIn());
+        return Objects.equals(scope, other.getScope())
+                && Objects.equals(expiresIn, other.getExpiresIn());
     }
 }

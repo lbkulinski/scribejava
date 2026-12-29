@@ -19,9 +19,11 @@ updates:
           - "patch"
     ignore:
       - dependency-name: "com.puppycrawl.tools:checkstyle"
-        versions: [ ">= 11" ]
+        versions:
+          - ">= 11"
       - dependency-name: "org.apache.felix:maven-bundle-plugin"
-        versions: [ ">= 6" ]
+        versions:
+          - ">= 6"
 
   - package-ecosystem: "github-actions"
     directory: "/"

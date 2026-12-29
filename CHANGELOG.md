@@ -10,6 +10,8 @@ This is a fork of [ScribeJava](https://github.com/scribejava/scribejava). The hi
 
 ## [Unreleased]
 
+## [9.0.1] - 2026-12-29
+
 ### Changed
 
 - Updated dependencies: Netty 4.2.22.Final, netty-tcnative 2.0.87.Final, Jackson Databind 2.23.1,
@@ -41,5 +43,6 @@ First release of the `net.lbku` fork, based on upstream ScribeJava 8.3.3.
 - `scribejava-httpclient-ning`, which depended on the end-of-life Netty 3 (and has no fixed release)
 - Donation links that pointed to the upstream maintainer
 
-[Unreleased]: https://github.com/lbkulinski/scribejava/compare/v9.0.0...HEAD
+[Unreleased]: https://github.com/lbkulinski/scribejava/compare/v9.0.1...HEAD
+[9.0.1]: https://github.com/lbkulinski/scribejava/compare/v9.0.0...v9.0.1
 [9.0.0]: https://github.com/lbkulinski/scribejava/releases/tag/v9.0.0

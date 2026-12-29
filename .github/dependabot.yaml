@@ -17,7 +17,6 @@ updates:
         update-types:
           - "minor"
           - "patch"
-    # These versions need a newer JDK than 11, which the build still supports.
     ignore:
       - dependency-name: "com.puppycrawl.tools:checkstyle"
         versions: [ ">= 11" ]

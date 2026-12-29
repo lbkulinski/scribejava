@@ -138,7 +138,7 @@ You can pull this fork from the central maven repository, just add these to your
 <dependency>
     <groupId>net.lbku</groupId>
     <artifactId>scribejava-apis</artifactId>
-    <version>9.0.0</version>
+    <version>9.0.1</version>
 </dependency>
 ```
 
@@ -147,7 +147,7 @@ And in case you need just core classes (that's it, without any external API (FB,
 <dependency>
     <groupId>net.lbku</groupId>
     <artifactId>scribejava-core</artifactId>
-    <version>9.0.0</version>
+    <version>9.0.1</version>
 </dependency>
 ```
 

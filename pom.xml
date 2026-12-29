@@ -3,7 +3,7 @@
     <groupId>net.lbku</groupId>
     <artifactId>scribejava</artifactId>
     <packaging>pom</packaging>
-    <version>9.0.0</version>
+    <version>9.0.1</version>
     <name>ScribeJava OAuth Library</name>
     <description>A maintained fork of ScribeJava, the simple OAuth library for Java, with updated dependencies</description>
     <url>https://github.com/lbkulinski/scribejava</url>

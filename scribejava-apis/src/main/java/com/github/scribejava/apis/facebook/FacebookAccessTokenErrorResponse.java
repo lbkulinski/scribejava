@@ -84,10 +84,8 @@ public class FacebookAccessTokenErrorResponse extends OAuthResponseException {
         if (!Objects.equals(type, other.getType())) {
             return false;
         }
-        if (codeInt != other.getCodeInt()) {
-            return false;
-        }
-        return Objects.equals(fbtraceId, other.getFbtraceId());
+        return codeInt == other.getCodeInt()
+                && Objects.equals(fbtraceId, other.getFbtraceId());
     }
 
     @Override

@@ -10,6 +10,11 @@ This is a fork of [ScribeJava](https://github.com/scribejava/scribejava). The hi
 
 ## [Unreleased]
 
+### Changed
+
+- Updated dependencies: Netty 4.2.22.Final, netty-tcnative 2.0.87.Final, Jackson Databind 2.23.1,
+  Jakarta XML Binding API 4.0.6, AsyncHttpClient 3.0.15 and Armeria 1.44.0.
+
 ## [9.0.0] - 2026-11-23
 
 First release of the `net.lbku` fork, based on upstream ScribeJava 8.3.3.

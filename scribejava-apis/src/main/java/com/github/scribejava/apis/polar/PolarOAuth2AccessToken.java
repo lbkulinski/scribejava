@@ -38,10 +38,7 @@ public class PolarOAuth2AccessToken extends OAuth2AccessToken {
         if (getClass() != obj.getClass()) {
             return false;
         }
-        if (!super.equals(obj)) {
-            return false;
-        }
-
-        return Objects.equals(userId, ((PolarOAuth2AccessToken) obj).getUserId());
+        return super.equals(obj)
+                && Objects.equals(userId, ((PolarOAuth2AccessToken) obj).getUserId());
     }
 }

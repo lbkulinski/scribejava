@@ -24,6 +24,12 @@ updates:
       - dependency-name: "org.apache.felix:maven-bundle-plugin"
         versions:
           - ">= 6"
+      - dependency-name: "com.squareup.okhttp3:okhttp"
+        versions:
+          - ">= 5"
+      - dependency-name: "com.squareup.okhttp3:mockwebserver"
+        versions:
+          - ">= 5"
 
   - package-ecosystem: "github-actions"
     directory: "/"

@@ -2,7 +2,8 @@
 
 ## Supported Versions
 
-Security fixes are made in the latest release of the `net.lbku` artifacts only.
+Security fixes are provided on a best-effort basis, and only for the latest release of the `net.lbku` artifacts. There is
+no guaranteed response or fix time.
 
 ## Reporting a Vulnerability
 
